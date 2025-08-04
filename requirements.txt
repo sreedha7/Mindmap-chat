@@ -1,0 +1,41 @@
+# MindMap Chat - Dependencies List
+# This file lists all required packages for the project
+
+# Core React Dependencies
+react@^18.2.0
+react-dom@^18.2.0
+react-scripts@5.0.1
+
+# Routing
+react-router-dom@^6.20.1
+
+# UI Components and Icons
+lucide-react@^0.294.0
+framer-motion@^10.16.16
+
+# File Upload
+react-dropzone@^14.2.3
+
+# Visualization
+react-force-graph@^1.43.4
+d3@^7.8.5
+
+# Content Processing
+react-markdown@^9.0.1
+react-syntax-highlighter@^15.5.0
+
+# Backend (Optional - for Supabase version)
+@supabase/supabase-js@^2.38.4
+
+# Development Dependencies
+tailwindcss@^3.3.6
+autoprefixer@^10.4.16
+postcss@^8.4.32
+
+# Node.js Version Requirement
+# Node.js >= 16.0.0
+# npm >= 8.0.0
+
+# Installation Commands:
+# npm install
+# npm start 
